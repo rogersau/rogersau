@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://maybalco.com"><img src="./assets/banner.png" alt="Maybal Co. — Independent Studio, Sydney NSW" width="100%" /></a>
+  <a href="https://maybalco.com"><img src="./assets/banner.png" alt="Maybal Co. — Side Projects & Tinkering, Sydney NSW" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -76,4 +76,4 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
 
 ---
 
-<sub>Made by James in Sydney · <a href="https://www.linkedin.com/in/jamesrogersau">LinkedIn</a></sub>
+<sub>Healthcare solutions architect in Sydney by day · tinkering on the side · <a href="https://www.linkedin.com/in/jamesrogersau">LinkedIn</a></sub>
