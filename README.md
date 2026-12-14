@@ -19,7 +19,7 @@
   <img src="https://raw.githubusercontent.com/rogersau/hafbot/main/docs-site/public/images/admin-overview.png" alt="HAF Bot web admin dashboard" width="100%" />
 </a>
 
-Discord bot & web dashboard for gaming communities — tickets, player linking, LFG, clans, anti-spam, and DayZ integrations.
+Helpful as f\*\*k — built to help our DayZ community thrive.
 [**hafbot.xyz ↗**](https://hafbot.xyz) · [Docs](https://docs.hafbot.xyz) · [Repo](https://github.com/rogersau/hafbot)
 
 <br />
@@ -29,14 +29,14 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
     <td width="33%" valign="top" align="center">
       <br />
       <a href="https://gentlegames.org">
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/memory-snap.png" width="42" alt="Memory Snap" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/drawing.png" width="42" alt="Drawing Pad" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/bubble-pop.png" width="42" alt="Bubble Pop" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/glitter-fall.png" width="42" alt="Glitter Fall" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/memory-snap.png" width="40" alt="Memory Snap" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/drawing.png" width="40" alt="Drawing Pad" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/bubble-pop.png" width="40" alt="Bubble Pop" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/glitter-fall.png" width="40" alt="Glitter Fall" />
       </a>
       <br /><br />
       <strong><a href="https://gentlegames.org">Gentle Games</a></strong><br />
-      Calm, sensory-friendly play.<br /><br />
+      Built for my daughter with ASD, without the sensory overload of most apps.<br /><br />
       <a href="https://gentlegames.org">Play ↗</a> · <a href="https://github.com/rogersau/gentle-games">Repo</a>
       <br /><br />
     </td>
@@ -47,7 +47,7 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
       </a>
       <br /><br />
       <strong><a href="https://github.com/rogersau/foir">FOIR</a></strong><br />
-      Self-hosted book discovery &amp; EPUB library.<br /><br />
+      “F**k off, I’m reading” — Tinder for books, to help my wife find her next read.<br /><br />
       <a href="https://github.com/rogersau/foir">Repo ↗</a>
       <br /><br />
     </td>
@@ -58,9 +58,41 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
       </a>
       <br /><br />
       <strong><a href="https://github.com/rogersau/MehTools">Meh Tools</a></strong><br />
-      Windows companion for OBS, NVIDIA vibrance &amp; stutter diagnostics.<br /><br />
+      Simple Windows tools to help me maximise my gaming time.<br /><br />
       <a href="https://github.com/rogersau/MehTools/releases/latest">Download ↗</a> · <a href="https://github.com/rogersau/MehTools">Repo</a>
       <br /><br />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">
+      <table width="100%">
+        <tr>
+          <td width="50%" valign="top" align="center">
+            <br />
+            <a href="https://rogersau.github.io/sleep-sounds/">
+              <img src="https://raw.githubusercontent.com/rogersau/sleep-sounds/main/docs/images/sleep-sounds-web.png" width="220" alt="Sleep Sounds mixer" />
+            </a>
+            <br /><br />
+            <strong><a href="https://rogersau.github.io/sleep-sounds/">Sleep Sounds</a></strong><br />
+            Open-source sound mixer to help me sleep with my chronic tinnitus.<br /><br />
+            <a href="https://rogersau.github.io/sleep-sounds/">Open app ↗</a> · <a href="https://github.com/rogersau/sleep-sounds">Repo</a>
+            <br /><br />
+          </td>
+          <td width="50%" valign="top" align="center">
+            <br />
+            <a href="https://rogersau.github.io/littlelight/">
+              <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/sleep.webp" width="70" alt="Sleep" />
+              <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/quiet.webp" width="70" alt="Quiet" />
+              <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/rise.webp" width="70" alt="Rise" />
+            </a>
+            <br /><br />
+            <strong><a href="https://rogersau.github.io/littlelight/">Little Light</a></strong><br />
+            Sleep-training clock for my daughter when we travel.<br /><br />
+            <a href="https://rogersau.github.io/littlelight/">Open app ↗</a> · <a href="https://github.com/rogersau/littlelight">Repo</a>
+            <br /><br />
+          </td>
+        </tr>
+      </table>
     </td>
   </tr>
 </table>
@@ -71,7 +103,6 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
 
 - **[sandcastle](https://github.com/rogersau/sandcastle)** — Orchestrate sandboxed coding agents in TypeScript
 - **[botprotect-haf](https://github.com/rogersau/botprotect-haf)** — Honeypot & cross-channel Discord spam protection on Cloudflare
-- **[sleep-sounds](https://github.com/rogersau/sleep-sounds)** — Offline sound mixer for sleep and focus
 - **[wardogs-markers](https://github.com/rogersau/wardogs-markers)** — Local highlight & event finder for WARDOGS
 
 ---
