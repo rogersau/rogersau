@@ -6,6 +6,7 @@
   <a href="https://hafbot.xyz"><strong>hafbot.xyz</strong></a> &nbsp;·&nbsp;
   <a href="https://gentlegames.org"><strong>gentlegames.org</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rogersau/foir"><strong>FOIR</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/rogersau/MehTools"><strong>Meh Tools</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/jamesrogersau"><strong>LinkedIn</strong></a>
 </p>
 
@@ -24,29 +25,40 @@ Discord bot & web dashboard for gaming communities — tickets, player linking, 
 
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td width="33%" valign="top" align="center">
       <br />
       <a href="https://gentlegames.org">
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/memory-snap.png" width="52" alt="Memory Snap" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/drawing.png" width="52" alt="Drawing Pad" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/bubble-pop.png" width="52" alt="Bubble Pop" />
-        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/glitter-fall.png" width="52" alt="Glitter Fall" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/memory-snap.png" width="42" alt="Memory Snap" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/drawing.png" width="42" alt="Drawing Pad" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/bubble-pop.png" width="42" alt="Bubble Pop" />
+        <img src="https://raw.githubusercontent.com/rogersau/gentle-games/master/docs/assets/games/glitter-fall.png" width="42" alt="Glitter Fall" />
       </a>
       <br /><br />
       <strong><a href="https://gentlegames.org">Gentle Games</a></strong><br />
-      Calm, sensory-friendly play without pressure.<br /><br />
+      Calm, sensory-friendly play.<br /><br />
       <a href="https://gentlegames.org">Play ↗</a> · <a href="https://github.com/rogersau/gentle-games">Repo</a>
       <br /><br />
     </td>
-    <td width="50%" valign="top" align="center">
+    <td width="33%" valign="top" align="center">
       <br />
       <a href="https://github.com/rogersau/foir">
-        <img src="https://raw.githubusercontent.com/rogersau/foir/main/app/static/logo-mark.png" width="60" alt="FOIR" />
+        <img src="https://raw.githubusercontent.com/rogersau/foir/main/app/static/logo-mark.png" width="54" alt="FOIR" />
       </a>
       <br /><br />
       <strong><a href="https://github.com/rogersau/foir">FOIR</a></strong><br />
       Self-hosted book discovery &amp; EPUB library.<br /><br />
       <a href="https://github.com/rogersau/foir">Repo ↗</a>
+      <br /><br />
+    </td>
+    <td width="34%" valign="top" align="center">
+      <br />
+      <a href="https://github.com/rogersau/MehTools">
+        <img src="./assets/mehtools-icon.png" width="54" alt="Meh Tools" />
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/rogersau/MehTools">Meh Tools</a></strong><br />
+      Windows companion for OBS, NVIDIA vibrance &amp; stutter diagnostics.<br /><br />
+      <a href="https://github.com/rogersau/MehTools/releases/latest">Download ↗</a> · <a href="https://github.com/rogersau/MehTools">Repo</a>
       <br /><br />
     </td>
   </tr>
