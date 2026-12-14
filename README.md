@@ -69,13 +69,13 @@ Helpful as f\*\*k — built to help our DayZ community thrive.
         <tr>
           <td width="50%" valign="top" align="center">
             <br />
-            <a href="https://rogersau.github.io/sleep-sounds/">
+            <a href="https://sleep.maybalco.com">
               <img src="https://raw.githubusercontent.com/rogersau/sleep-sounds/main/docs/images/sleep-sounds-web.png" width="220" alt="Sleep Sounds mixer" />
             </a>
             <br /><br />
-            <strong><a href="https://rogersau.github.io/sleep-sounds/">Sleep Sounds</a></strong><br />
+            <strong><a href="https://sleep.maybalco.com">Sleep Sounds</a></strong><br />
             Open-source sound mixer to help me sleep with my chronic tinnitus.<br /><br />
-            <a href="https://rogersau.github.io/sleep-sounds/">Open app ↗</a> · <a href="https://github.com/rogersau/sleep-sounds">Repo</a>
+            <a href="https://sleep.maybalco.com">Open app ↗</a> · <a href="https://github.com/rogersau/sleep-sounds">Repo</a>
             <br /><br />
           </td>
           <td width="50%" valign="top" align="center">
