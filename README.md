@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="Maybal Co. — Independent Studio, Sydney NSW" width="100%" />
+  <a href="https://maybalco.com"><img src="./assets/banner.png" alt="Maybal Co. — Independent Studio, Sydney NSW" width="100%" /></a>
 </p>
 
 <p align="center">
+  <a href="https://maybalco.com"><strong>maybalco.com</strong></a> &nbsp;·&nbsp;
   <a href="https://hafbot.xyz"><strong>hafbot.xyz</strong></a> &nbsp;·&nbsp;
   <a href="https://gentlegames.org"><strong>gentlegames.org</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/rogersau/foir"><strong>FOIR</strong></a> &nbsp;·&nbsp;
