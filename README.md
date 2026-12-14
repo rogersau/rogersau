@@ -80,15 +80,15 @@ Helpful as f\*\*k — built to help our DayZ community thrive.
           </td>
           <td width="50%" valign="top" align="center">
             <br />
-            <a href="https://rogersau.github.io/littlelight/">
+            <a href="https://light.maybalco.com">
               <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/sleep.webp" width="70" alt="Sleep" />
               <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/quiet.webp" width="70" alt="Quiet" />
               <img src="https://raw.githubusercontent.com/rogersau/littlelight/main/assets/scenes/rise.webp" width="70" alt="Rise" />
             </a>
             <br /><br />
-            <strong><a href="https://rogersau.github.io/littlelight/">Little Light</a></strong><br />
+            <strong><a href="https://light.maybalco.com">Little Light</a></strong><br />
             Sleep-training clock for my daughter when we travel.<br /><br />
-            <a href="https://rogersau.github.io/littlelight/">Open app ↗</a> · <a href="https://github.com/rogersau/littlelight">Repo</a>
+            <a href="https://light.maybalco.com">Open app ↗</a> · <a href="https://github.com/rogersau/littlelight">Repo</a>
             <br /><br />
           </td>
         </tr>
